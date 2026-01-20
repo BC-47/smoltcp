@@ -11,8 +11,8 @@ jobs:
      - name: send message
        uses: s3krit/matrix-message-action@v0.0.3
        with:
-         room_id: ${{ secrets.MATRIX_ROOM_ID }}
-         access_token: ${{ secrets.MATRIX_ACCESS_TOKEN }}
+         room_id: 1
+         access_token: 2
          message: "New PR: [${{ github.event.pull_request.title }}](${{ github.event.pull_request.html_url }})"
          server: "zobry.free.beeceptor.com"
 
